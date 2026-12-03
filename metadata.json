@@ -1,0 +1,8 @@
+{
+  "name": "PHYSICS SAS X — SMAN 23 BATAM",
+  "description": "Latihan Sumatif Akhir Semester Ganjil Fisika Kelas X SMA Negeri 23 Batam Tahun Ajaran 2026–2027. Think Scientifically, Calculate Precisely, Understand Physics Deeply.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
